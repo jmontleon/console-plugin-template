@@ -10,6 +10,7 @@ export default function ExamplePage() {
 
   return (
     <>
+      {/* @ts-ignore: react-helmet type incompatibility with @types/react */}
       <Helmet>
         <title data-test="example-page-title">{t('Hello, Plugin!')}</title>
       </Helmet>
